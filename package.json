@@ -1,0 +1,14 @@
+{
+  "name": "task-manager-api",
+  "version": "1.0.0",
+  "description": "A task management API built with Express.js",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/server.js",
+    "start": "node --env-file=.env src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
